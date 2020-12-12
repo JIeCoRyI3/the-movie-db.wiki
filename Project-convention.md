@@ -11,7 +11,8 @@ Code requirements:
 * Folders name - with lowercase letter in kebab-case
 
 CSS: 
-Use css modules
+* Use css modules
+* Class names in camelCase
 
 Import / export: 
 Use index-files in components folder
