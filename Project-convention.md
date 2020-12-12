@@ -30,3 +30,6 @@ First word with uppercase letter. The first word should indicate what the merge 
 Commit naming: with lowercase letter in kebab-case
 
 For the pritier to work correctly, you need to do sommits via Bash / CLI
+
+
+In the MR, you need to add screenshots of components, a link to the task in Trello, and a link to the commit
