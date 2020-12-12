@@ -8,6 +8,7 @@ Code requirements:
 
 * Component name - with uppercase first letter in PascalCase
 * Component folder name - with uppercase first letter in PascalCase
+* Folders name - with lowercase letter in kebab-case
 
 CSS: 
 Use css modules
