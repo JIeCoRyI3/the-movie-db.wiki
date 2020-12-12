@@ -27,3 +27,4 @@ First word with uppercase letter. The first word should indicate what the merge 
 - component-number-five done - wrong.
 ```
 
+Commit naming: with lowercase letter in kebab-case
