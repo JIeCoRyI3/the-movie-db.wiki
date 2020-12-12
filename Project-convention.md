@@ -9,3 +9,12 @@ Code requirements:
 * Component name - with uppercase first letter in PascalCase
 * Component folder name - with lowercase first letter in kebab-case
 
+CSS: 
+Use css modules
+
+Import / export: 
+Use index-files in components folder
+
+Branch naming: 
+Branch naming in kebab-case
+
