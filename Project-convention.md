@@ -28,3 +28,5 @@ First word with uppercase letter. The first word should indicate what the merge 
 ```
 
 Commit naming: with lowercase letter in kebab-case
+
+For the pritier to work correctly, you need to do sommits via Bash / CLI
