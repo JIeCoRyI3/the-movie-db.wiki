@@ -19,3 +19,11 @@ Use index-files in components folder
 Branch naming: 
 Branch naming in kebab-case
 
+MR naming: 
+First word with uppercase letter. The first word should indicate what the merge request is doing and should be a verb. 
+* For example: 
+```diff 
++ Delete some trash-files - right 
+- component-number-five done - wrong.
+```
+
