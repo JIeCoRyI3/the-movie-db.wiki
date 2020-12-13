@@ -9,7 +9,6 @@ Then, you can use any methods from class. Like this:
 api.filterBy(...).then(response => ...);
 
 Methods: 
-
 ```dif
  filterBy(filterObj)
  * return response of filtered films
@@ -18,5 +17,21 @@ Methods:
  {
     query: 'Some title', // required
     page: 5, // optional
+ }
+```
+
+```dif
+ detailsFromFilm(id)
+ * return response of current film
+ * id - ID of selected film
+```
+
+```dif
+ filterWithGenres(genreObj)
+ * return response of filtered films
+ * in genreObj you should create fields with filter. 
+ * Object should be like this: 
+ {
+    with_genres: '1, 3', // required
  }
 ```
