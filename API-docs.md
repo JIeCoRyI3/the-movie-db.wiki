@@ -35,3 +35,8 @@ Methods:
     with_genres: '1, 3', // required
  }
 ```
+
+```dif
+ getAllGenres()
+ * return response of all genres
+```
