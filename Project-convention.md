@@ -2,7 +2,8 @@ Disign requirements:
 
 * Buttons: btn btn-primary
 * Font: Arial, font-size html 10 px, rest in em / rem
-* Backgrounds color: # 33d1d6
+* Backgrounds color for Header and Footer: #33d1d6
+* Backgrounds color for Main: #ebf6fc
 
 Code requirements: 
 
